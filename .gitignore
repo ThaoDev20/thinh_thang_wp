@@ -1,0 +1,13 @@
+# IDE rác
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Node modules (nếu Hào dùng Tailwind/Laravel Mix/Vite)
+node_modules/
+
+# Các file backup hoặc log
+*.log
+*.sql
+*.zip

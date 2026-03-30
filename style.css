@@ -1,0 +1,27 @@
+/*
+Theme Name: Thinh Thang Web
+Author: Do Le Thao
+Version: 1.0
+*//* Custom Scrollbar */
+::-webkit-scrollbar { width: 12px; }
+::-webkit-scrollbar-track { background: #ffffff; }
+::-webkit-scrollbar-thumb {
+    background-color: #d07b06;
+    background-image: linear-gradient(45deg, rgba(255,255,255,0.2) 25%, transparent 25%, transparent 50%, rgba(255,255,255,0.2) 50%, rgba(255,255,255,0.2) 75%, transparent 75%, transparent);
+    background-size: 10px 10px;
+    border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover { background-color: #a66205; }
+
+
+/* Ẩn hoàn toàn icon mũi tên trên tất cả các cấp menu */
+#mega-menu-wrap-primary-menu #mega-menu-primary-menu .mega-indicator {
+    display: none !important;
+}
+
+/* Chỉnh lại padding cho chữ menu cân đối sau khi mất mũi tên */
+#mega-menu-wrap-primary-menu #mega-menu-primary-menu > li.mega-menu-item > a.mega-menu-link {
+    padding-right: 15px !important; /* Khoảng cách này tùy Hào chỉnh cho đẹp mắt */
+}
+
+
